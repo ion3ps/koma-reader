@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean manga panel grid motif -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,26h24v32h-24z" />
+    <path
+        android:fillColor="#D9E2EC"
+        android:pathData="M56,26h24v20h-24z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,50h24v32h-24z" />
+    <path
+        android:fillColor="#9FB3C8"
+        android:pathData="M28,62h24v20h-24z" />
+</vector>
