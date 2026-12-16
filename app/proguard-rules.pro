@@ -2,3 +2,4 @@
 -keep class com.koma.reader.data.model.** { *; }
 -dontwarn okhttp3.**
 -dontwarn okio.**
+-dontwarn com.google.errorprone.annotations.**
